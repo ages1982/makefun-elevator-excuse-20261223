@@ -1,5 +1,5 @@
 import os
-ENTRY = 'I stopped between 12 and 14 because the man who mashes my Close Door button before anyone can board deserved a floor with no door at all.'
+ENTRY = 'I stopped between 12 and 14 because the man who mashes my Close Door button before anyone can board deserved a floor of his own, with no door at all.'
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 try:
     os.makedirs(out, exist_ok=True)
