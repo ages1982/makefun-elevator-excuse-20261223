@@ -4,12 +4,12 @@
 
 # A Floor With No Door
 
-One line (137 characters): an elevator's first-person excuse for
+One line (149 characters): an elevator's first-person excuse for
 stopping between floors, delivered by a small Python program (standard
 library only) that writes it to `/output/entry.txt` and prints it.
 Deterministic, no network, no clock, no randomness.
 
-> I stopped between 12 and 14 because the man who mashes my Close Door button before anyone can board deserved a floor with no door at all.
+> I stopped between 12 and 14 because the man who mashes my Close Door button before anyone can board deserved a floor of his own, with no door at all.
 
 ## Run it
 
